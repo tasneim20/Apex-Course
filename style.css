@@ -1,0 +1,395 @@
+/* =========================
+   1. Global Styles
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --primary: #4f46e5;
+  --primary-dark: #3730a3;
+  --secondary: #eef2ff;
+  --background: #f8fafc;
+  --white: #ffffff;
+  --text: #1e293b;
+  --muted: #64748b;
+  --border: #e2e8f0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--background);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 35px 0;
+}
+
+/* =========================
+   2. Header & Navigation
+========================= */
+
+header {
+  background: linear-gradient(135deg, #312e81, #4f46e5);
+  color: var(--white);
+  text-align: center;
+  padding: 55px 20px 35px;
+}
+
+header h1 {
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+header h2 {
+  font-size: 19px;
+  font-weight: 400;
+  color: #e0e7ff;
+  margin-bottom: 25px;
+}
+
+header p {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+header a {
+  color: white;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+header a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: white;
+}
+
+/* =========================
+   3. Main Layout
+========================= */
+
+main {
+  max-width: 1050px;
+  margin: 40px auto;
+  padding: 0 25px;
+}
+
+section,
+aside {
+  background-color: var(--white);
+  padding: 30px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  border: 1px solid var(--border);
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+section h2,
+aside h2 {
+  color: var(--primary-dark);
+  font-size: 25px;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--secondary);
+}
+
+section h3 {
+  color: var(--text);
+  margin: 15px 0 8px;
+}
+
+section p {
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+/* =========================
+   4. Education
+========================= */
+
+#education article {
+  background-color: var(--secondary);
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 4px solid var(--primary);
+}
+
+#education article h3 {
+  color: var(--primary-dark);
+}
+
+/* =========================
+   5. Skills
+========================= */
+
+#skills ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 12px 0 25px;
+}
+
+#skills li {
+  background-color: var(--secondary);
+  color: var(--primary-dark);
+  padding: 8px 15px;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* =========================
+   6. Projects
+========================= */
+
+#projects article {
+  background-color: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 22px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+#projects article:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.1);
+}
+
+#projects article h3 {
+  color: var(--primary-dark);
+  font-size: 20px;
+}
+
+#projects article ul {
+  margin: 10px 0 15px 22px;
+  color: var(--muted);
+}
+
+#projects article a {
+  display: inline-block;
+  margin: 5px 0;
+  font-weight: 600;
+}
+
+/* =========================
+   7. Training
+========================= */
+
+#training ol {
+  padding-left: 25px;
+}
+
+#training li {
+  padding: 12px 15px;
+  margin-bottom: 12px;
+  background-color: var(--secondary);
+  border-left: 4px solid var(--primary);
+  border-radius: 7px;
+}
+
+#training li strong {
+  color: var(--primary-dark);
+}
+
+#training li p {
+  margin: 3px 0 0;
+}
+
+/* =========================
+   8. Aside / Social Links
+========================= */
+
+aside ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+aside a {
+  display: inline-block;
+  background-color: var(--secondary);
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+aside a:hover {
+  background-color: var(--primary);
+  color: white;
+}
+
+/* =========================
+   9. Contact Form
+========================= */
+
+fieldset {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+
+legend {
+  color: var(--primary-dark);
+  font-weight: bold;
+  padding: 0 8px;
+}
+
+label {
+  font-weight: 600;
+  color: var(--text);
+}
+
+input:not([type="radio"]):not([type="checkbox"]),
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 7px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 14px;
+  background-color: #fff;
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  accent-color: var(--primary);
+  margin: 10px 5px 10px 0;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 5px 5px 0 0;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: var(--primary-dark);
+}
+
+button[type="reset"] {
+  background-color: #64748b;
+}
+
+button[type="reset"]:hover {
+  background-color: #475569;
+}
+
+/* =========================
+   10. Footer
+========================= */
+
+footer {
+  background-color: #1e1b4b;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+footer p {
+  margin: 7px 0;
+}
+
+footer a {
+  color: #c7d2fe;
+}
+
+footer a:hover {
+  color: white;
+}
+
+/* =========================
+   11. Responsive Design
+========================= */
+
+@media (max-width: 600px) {
+  header {
+    padding: 35px 15px;
+  }
+
+  header h1 {
+    font-size: 27px;
+  }
+
+  header h2 {
+    font-size: 16px;
+  }
+
+  header p {
+    gap: 5px;
+  }
+
+  header a {
+    font-size: 13px;
+    padding: 6px;
+  }
+
+  main {
+    margin: 20px auto;
+    padding: 0 12px;
+  }
+
+  section,
+  aside {
+    padding: 20px 15px;
+  }
+
+  section h2,
+  aside h2 {
+    font-size: 21px;
+  }
+
+  #skills li {
+    font-size: 12px;
+  }
+
+  button {
+    width: 100%;
+    margin: 5px 0;
+  }
+}
